@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="style css">
+    <title>CV de mohammed amine - Étudiant en sciences infirmieres</title>
+</head>
+<body>
+
+    <header>
+        <h1>MOHAMED AMIN</h1>
+        <p>Étudiant en Sciences infirmiéres 
+
+        <ul>
+            <li>Email : chadidhieb6@gmail.com</li>
+            <li>Téléphone : +216 25838066</li>
+            <li>Localisation : gafsa, tunisie</li>
+            <li>Lien : <a href="#">Profil GitHub</a> | <a href="#">LinkedIn</a></li>
+        </ul>
+    </header>
+
+    <hr>
+
+    <section>
+        <h2>Formation</h2>
+        <ul>
+            <li>
+                <strong>Licence en Sciences infirmieres<</strong> (2025 - Présent)
+                <br>Université / Faculté upsat sousse- Spécialité
+            </li>
+            <li>
+                <strong>Baccalauréat</strong> (2025)
+                <br>Lycée - Section science
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Langues</h2>
+        <ul>
+            <li>Arabe : Maternel</li>
+            <li>Français : Courant</li>
+            <li>Anglais : Technique</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Centres d'intérêt</h2>
+        <p>Cybersécurité, E-sports, Lecture technique.</p>
+    </section>
+
+</body>
+</html>
